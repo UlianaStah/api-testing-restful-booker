@@ -1,6 +1,6 @@
 # API Testing: Restful-booker
 
-[![API tests]((https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml/badge.svg)](https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml)
+[![API tests](https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml/badge.svg)](https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml)
 ![Mocha](https://img.shields.io/badge/Mocha-v12-8D6748)
 ![Chai](https://img.shields.io/badge/Chai-v6-A30701)
 ![Axios](https://img.shields.io/badge/Axios-v1-5A29E4)
