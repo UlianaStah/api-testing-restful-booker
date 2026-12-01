@@ -1,6 +1,11 @@
 # API Testing: Restful-booker
 
-[![API tests]((https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml/badge.svg)](https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml))
+[![API tests]((https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml/badge.svg)](https://github.com/UlianaStah/api-testing-restful-booker/actions/workflows/tests.yml)
+![Mocha](https://img.shields.io/badge/Mocha-v12-8D6748)
+![Chai](https://img.shields.io/badge/Chai-v6-A30701)
+![Axios](https://img.shields.io/badge/Axios-v1-5A29E4)
+![Node.js](https://img.shields.io/badge/Node.js-v18+-339933)
+![Language](https://img.shields.io/badge/Language-JavaScript-F7DF1E)
 
 Automated REST API tests for [Restful-booker](https://restful-booker.herokuapp.com/), a practice API for hotel bookings. The project covers authentication, the full create-read-update-delete cycle for bookings, a health check, and negative scenarios. It also documents two bugs found in the API.
 
