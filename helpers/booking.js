@@ -13,52 +13,38 @@ export const validBooking = {
   additionalneeds: 'Breakfast',
 };
 
-export async function createBooking(data = validBooking) {
-    return axios.post(`${BASE_URL}/booking`, data, {
-        headers: { Accept: 'application/json' },
-        validateStatus: () => true,
-    });
-}
-
-export async function getBooking(id) {
-    return axios.get(`${BASE_URL}/booking/${id}`, {
-        headers: { Accept: 'application/json' },
-        validateStatus: () => true,
-    });
-}    
-
-export async function updateBooking(id, data, token) {
+async function request(method,endpoint, data = null, token = null) {
     const headers = { Accept: 'application/json' };
 
     if(token) {
         headers.Cookie = `token=${token}`;
     }
-    return axios.put(`${BASE_URL}/booking/${id}`, data, {
+
+    return axios.request({
+        method,
+        url: `${BASE_URL}${endpoint}`,
+        data,
         headers,
-        validateStatus: () => true
+        validateStatus: () => true,
     });
 }
 
-export async function patchBooking(id,data, token) {
-    const headers = { Accept: 'application/json'};
+export async function createBooking(data = validBooking) {
+    return request('post', `/booking`, data);
+    };
 
-    if(token){
-        headers.Cookie = `token=${token}`;
-    }
-    return axios.patch(`${BASE_URL}/booking/${id}`, data, {
-        headers,
-        validateStatus: () => true
-    });    
+export async function getBooking(id) {
+    return request('get', `/booking/${id}`);
+    };   
+
+export async function updateBooking(id, data, token) {
+    return request('put', `/booking/${id}`, data, token);
+}
+
+export async function patchBooking(id,data, token) {
+    return request('patch', `/booking/${id}`, data, token);
 }
 
 export async function deleteBooking(id, token) {
-    const headers = { Accept: 'application/json' };
-
-    if(token){
-        headers.Cookie = `token=${token}`;
-    }
-    return axios.delete(`${BASE_URL}/booking/${id}`, {
-        headers,
-        validateStatus: () => true
-    });    
+    return request('delete', `/booking/${id}`, null, token);
 }
